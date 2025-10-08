@@ -1,0 +1,132 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    background: url(../IMAGES/minecraft-10th-5120x2880-23769.jpg) no-repeat !important;
+    background-attachment: fixed;
+    /* background:  red !important; */
+}
+
+.font-fantasy {
+    font-family: fantasy;
+    color: white;
+}
+
+
+.logoSpan {
+    background: linear-gradient(to left, rgb(84, 170, 203), rgb(116, 216, 255), rgb(84, 170, 203), rgb(84, 170, 203), rgb(84, 170, 203));
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+}
+
+@keyframes animate-gradient {
+    to {
+        background-position: 200%;
+
+    }
+}
+
+.navbar {
+    background: linear-gradient(rgb(0, 6, 38), rgb(8, 61, 101)) !important;
+}
+
+.card-color {
+    background-color: rgba(0, 6, 38, 0.3) !important;
+    backdrop-filter: blur(100px) !important;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.hide {
+    display: none !important;
+}
+
+.card-hover:hover {
+    transition: 0.5s;
+    box-shadow: 0px 0px 50px 3px rgb(105, 206, 240);
+    transform: matrix3d(1, 0, 0.00, 0, 0.00, 1, 0.00, 0, 0, 0, 1, 0, 0, -10, 0, 1);
+    -webkit-transform: matrix3d(1, 0, 0.00, 0, 0.00, 1, 0.00, 0, 0, 0, 1, 0, 0, -10, 0, 1);
+}
+
+/* ///////////////////////////////////////////////////////////////////// */
+.user_Info li,
+.user_Info {
+    display: none;
+}
+
+/* ///////////////////////////////////////////////////////////////////// */
+
+.menu1 {
+    top: 90px;
+    right: 50px;
+    background-color: rgba(255, 255, 255, 0) !important;
+    backdrop-filter: blur(100px) !important;
+    display: none;
+}
+
+/* ///////////////////////////////////////////////////////////////////// */
+
+.card-action {
+    transition: 0.3s;
+
+}
+
+#hard {
+    color: red;
+
+}
+
+.lol {
+    object-fit: cover;
+}
+
+.hardshadow,
+#hard:hover {
+    text-shadow: 0 0 10px red;
+    transition: 0.3s;
+}
+
+
+#removeToCart {
+    display: none;
+}
+
+.viewAll:hover,
+#btnAddToCart:hover {
+    color: white;
+}
+
+.ccc:hover {
+    color: black !important;
+}
+
+.card-img {
+    height: 480px !important;
+    overflow: hidden;
+}
+
+.card-img-top:hover {
+    transition: 1s;
+    transform: scale(1.1);
+}
+
+/* ///////////////////////////////////////////////////////////////////// */
+.line {
+    height: 5px;
+    padding: 0px;
+    background: rgb(0, 191, 255);
+}
+
+.FavTex:hover {
+    width: 50% !important;
+    transition: 0.2s;
+}
